@@ -640,6 +640,144 @@ class NODE_MT_gn_output_base(node_add_menu.NodeMenu):
         self.draw_assets_for_catalog(layout, self.bl_label)
 
 
+class NODE_MT_gn_fx_base(node_add_menu.NodeMenu):
+    bl_label = "FX"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.draw_menu(layout, path="FX/Vellum")
+        self.draw_menu(layout, path="FX/POP")
+        self.draw_menu(layout, path="FX/RBD")
+        self.draw_menu(layout, path="FX/FLIP")
+        self.draw_menu(layout, path="FX/MPM")
+        self.draw_menu(layout, path="FX/Pyro")
+        self.draw_menu(layout, path="FX/PBD")
+        layout.separator()
+        self.draw_menu(layout, path="FX/Tools")
+
+        self.draw_assets_for_catalog(layout, self.bl_label)
+
+
+class NODE_MT_gn_fx_vellum_base(node_add_menu.NodeMenu):
+    bl_label = "Vellum"
+    menu_path = "FX/Vellum"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeVellumConfigureBalloon")
+        self.node_operator(layout, "GeometryNodeVellumConfigureCloth")
+        self.node_operator(layout, "GeometryNodeVellumConfigureGlue")
+        self.node_operator(layout, "GeometryNodeVellumConfigureGrain")
+        self.node_operator(layout, "GeometryNodeVellumConfigureHair")
+        self.node_operator(layout, "GeometryNodeVellumConfigureShapeMatch")
+        self.node_operator(layout, "GeometryNodeVellumConfigureStruts")
+        self.node_operator(layout, "GeometryNodeVellumConfigureTetSoftBody")
+        layout.separator()
+        self.node_operator(layout, "GeometryNodeVellumDrape")
+        self.node_operator(layout, "GeometryNodeVellumPin")
+        self.node_operator(layout, "GeometryNodeVellumRestBlend")
+        layout.separator()
+        self.node_operator(layout, "GeometryNodeVellumSolver")
+        self.node_operator(layout, "GeometryNodeVellumTear")
+        self.node_operator(layout, "GeometryNodeVellumTetDeform")
+        self.node_operator(layout, "GeometryNodeVellumUnpack")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_pop_base(node_add_menu.NodeMenu):
+    bl_label = "POP"
+    menu_path = "FX/POP"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodePOPAttract")
+        self.node_operator(layout, "GeometryNodePOPCurlNoise")
+        self.node_operator(layout, "GeometryNodePOPDrag")
+        self.node_operator(layout, "GeometryNodePOPWind")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_rbd_base(node_add_menu.NodeMenu):
+    bl_label = "RBD"
+    menu_path = "FX/RBD"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeVoronoiFracture")
+        self.node_operator(layout, "GeometryNodeRBDConfigure")
+        self.node_operator(layout, "GeometryNodeRBDConstraintsFromProximity")
+        self.node_operator(layout, "GeometryNodeRBDSolver")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_flip_base(node_add_menu.NodeMenu):
+    bl_label = "FLIP"
+    menu_path = "FX/FLIP"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeFLIPSource")
+        self.node_operator(layout, "GeometryNodeFLIPSolver")
+        self.node_operator(layout, "GeometryNodeParticleFluidSurface")
+        layout.separator()
+        self.node_operator(layout, "GeometryNodeWhitewaterSource")
+        self.node_operator(layout, "GeometryNodeWhitewaterSolver")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_mpm_base(node_add_menu.NodeMenu):
+    bl_label = "MPM"
+    menu_path = "FX/MPM"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeMPMSource")
+        self.node_operator(layout, "GeometryNodeMPMSolver")
+        self.node_operator(layout, "GeometryNodeParticleFluidSurface")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_pyro_base(node_add_menu.NodeMenu):
+    bl_label = "Pyro"
+    menu_path = "FX/Pyro"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodePyroSource")
+        self.node_operator(layout, "GeometryNodePyroSolver")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_tools_base(node_add_menu.NodeMenu):
+    bl_label = "Tools"
+    menu_path = "FX/Tools"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeStick")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
+class NODE_MT_gn_fx_pbd_base(node_add_menu.NodeMenu):
+    bl_label = "PBD"
+    menu_path = "FX/PBD"
+
+    def draw(self, _context):
+        layout = self.layout
+        self.node_operator(layout, "GeometryNodeConnectPoints")
+        self.node_operator(layout, "GeometryNodeDistanceConstraint")
+        self.node_operator(layout, "GeometryNodePointSelfCollision")
+
+        self.draw_assets_for_catalog(layout, self.menu_path)
+
+
 class NODE_MT_gn_point_base(node_add_menu.NodeMenu):
     bl_label = "Point"
 
@@ -662,6 +800,7 @@ class NODE_MT_gn_point_base(node_add_menu.NodeMenu):
 
         layout.separator()
         self.node_operator(layout, "GeometryNodePointsSetType")
+
 
         self.draw_assets_for_catalog(layout, self.bl_label)
 
@@ -1092,6 +1231,8 @@ class NODE_MT_gn_all_base(node_add_menu.NodeMenu):
     def draw(self, context):
         del context
         layout = self.layout
+        self.draw_menu(layout, "FX")
+        layout.separator()
         self.draw_menu(layout, "Input")
         self.draw_menu(layout, "Output")
         layout.separator()
@@ -1153,6 +1294,15 @@ add_menus = {
     "NODE_MT_geometry_node_mesh_topology": NODE_MT_gn_mesh_topology_base,
     "NODE_MT_category_GEO_UV": NODE_MT_gn_mesh_primitives_base,
     "NODE_MT_category_GEO_POINT": NODE_MT_gn_point_base,
+    "NODE_MT_category_GEO_FX": NODE_MT_gn_fx_base,
+    "NODE_MT_category_GEO_FX_VELLUM": NODE_MT_gn_fx_vellum_base,
+    "NODE_MT_category_GEO_FX_POP": NODE_MT_gn_fx_pop_base,
+    "NODE_MT_category_GEO_FX_RBD": NODE_MT_gn_fx_rbd_base,
+    "NODE_MT_category_GEO_FX_PBD": NODE_MT_gn_fx_pbd_base,
+    "NODE_MT_category_GEO_FX_TOOLS": NODE_MT_gn_fx_tools_base,
+    "NODE_MT_category_GEO_FX_FLIP": NODE_MT_gn_fx_flip_base,
+    "NODE_MT_category_GEO_FX_MPM": NODE_MT_gn_fx_mpm_base,
+    "NODE_MT_category_GEO_FX_PYRO": NODE_MT_gn_fx_pyro_base,
     "NODE_MT_category_simulation": NODE_MT_gn_simulation_base,
     "NODE_MT_category_GEO_VOLUME": NODE_MT_gn_volume_base,
     "NODE_MT_geometry_node_GEO_VOLUME_READ": NODE_MT_gn_volume_read_base,
@@ -1220,6 +1370,15 @@ swap_menus = {
     "NODE_MT_gn_mesh_topology_swap": NODE_MT_gn_mesh_topology_base,
     "NODE_MT_gn_mesh_primitives_swap": NODE_MT_gn_mesh_primitives_base,
     "NODE_MT_gn_point_swap": NODE_MT_gn_point_base,
+    "NODE_MT_gn_fx_swap": NODE_MT_gn_fx_base,
+    "NODE_MT_gn_fx_vellum_swap": NODE_MT_gn_fx_vellum_base,
+    "NODE_MT_gn_fx_pop_swap": NODE_MT_gn_fx_pop_base,
+    "NODE_MT_gn_fx_rbd_swap": NODE_MT_gn_fx_rbd_base,
+    "NODE_MT_gn_fx_pbd_swap": NODE_MT_gn_fx_pbd_base,
+    "NODE_MT_gn_fx_tools_swap": NODE_MT_gn_fx_tools_base,
+    "NODE_MT_gn_fx_flip_swap": NODE_MT_gn_fx_flip_base,
+    "NODE_MT_gn_fx_mpm_swap": NODE_MT_gn_fx_mpm_base,
+    "NODE_MT_gn_fx_pyro_swap": NODE_MT_gn_fx_pyro_base,
     "NODE_MT_gn_simulation_swap": NODE_MT_gn_simulation_base,
     "NODE_MT_gn_volume_swap": NODE_MT_gn_volume_base,
     "NODE_MT_gn_volume_read_swap": NODE_MT_gn_volume_read_base,

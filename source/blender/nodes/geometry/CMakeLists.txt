@@ -215,6 +215,8 @@ set(SRC
   nodes/node_geo_mesh_subdivide.cc
   nodes/node_geo_mesh_to_curve.cc
   nodes/node_geo_mesh_to_density_grid.cc
+  nodes/node_geo_connect_points.cc
+  nodes/node_geo_distance_constraint.cc
   nodes/node_geo_mesh_to_points.cc
   nodes/node_geo_mesh_to_sdf_grid.cc
   nodes/node_geo_mesh_to_volume.cc
@@ -231,6 +233,40 @@ set(SRC
   nodes/node_geo_nurbs_weight.cc
   nodes/node_geo_object_info.cc
   nodes/node_geo_offset_point_in_curve.cc
+  nodes/node_geo_point_self_collision.cc
+  nodes/node_geo_stick.cc
+  nodes/node_geo_vellum_configure_cloth.cc
+  nodes/node_geo_vellum_configure_balloon.cc
+  nodes/node_geo_vellum_configure_glue.cc
+  nodes/node_geo_vellum_configure_grain.cc
+  nodes/node_geo_vellum_configure_shape_match.cc
+  nodes/node_geo_vellum_tear.cc
+  nodes/node_geo_vellum_tet_deform.cc
+  nodes/node_geo_vellum_configure_hair.cc
+  nodes/node_geo_vellum_configure_struts.cc
+  nodes/node_geo_vellum_configure_tet_softbody.cc
+  nodes/node_geo_pop_attract.cc
+  nodes/node_geo_pop_curl_noise.cc
+  nodes/node_geo_pop_drag.cc
+  nodes/node_geo_pop_wind.cc
+  nodes/node_geo_flip_solver.cc
+  nodes/node_geo_flip_source.cc
+  nodes/node_geo_mpm_solver.cc
+  nodes/node_geo_mpm_source.cc
+  nodes/node_geo_particle_fluid_surface.cc
+  nodes/node_geo_whitewater_solver.cc
+  nodes/node_geo_pyro_solver.cc
+  nodes/node_geo_pyro_source.cc
+  nodes/node_geo_whitewater_source.cc
+  nodes/node_geo_rbd_configure.cc
+  nodes/node_geo_rbd_constraints_from_proximity.cc
+  nodes/node_geo_rbd_solver.cc
+  nodes/node_geo_voronoi_fracture.cc
+  nodes/node_geo_vellum_drape.cc
+  nodes/node_geo_vellum_rest_blend.cc
+  nodes/node_geo_vellum_unpack.cc
+  nodes/node_geo_vellum_pin.cc
+  nodes/node_geo_vellum_solver.cc
   nodes/node_geo_points.cc
   nodes/node_geo_points_to_curves.cc
   nodes/node_geo_points_to_sdf_grid.cc
@@ -341,6 +377,15 @@ set(SRC
   node_geometry_util.cc
 
   node_geometry_util.hh
+  node_geo_point_hash.hh
+  node_geo_vellum.hh
+  node_geo_rbd.hh
+  node_geo_flip.hh
+  node_geo_mpm.hh
+  node_geo_fx_collider.hh
+  node_geo_pop.hh
+  node_geo_rbd_coupling.hh
+  node_geo_vellum_ui.hh
 )
 
 set(LIB

@@ -69,3 +69,13 @@ c676fe02-8d25-49a1-b672-11aee0918221:Hair/Read:Hair-Read
 f8291c19-ec70-4a53-82d5-40b68a0c3a86:Shading:Shading
 2571be08-e20a-48a8-80c8-26171509f863:Shading/Utilities:Shading-Utilities
 9cd554d5-1d8f-43dd-a2ab-41635557769b:Shading/Utilities/Vector:Shading-Utilities-Vector
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e60:FX:FX
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e70:FX/Presets:FX-Presets
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e71:FX/Presets/Vellum:FX-Presets-Vellum
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e72:FX/Presets/POP:FX-Presets-POP
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e73:FX/Presets/RBD:FX-Presets-RBD
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e74:FX/Presets/FLIP:FX-Presets-FLIP
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e75:FX/Presets/MPM:FX-Presets-MPM
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e76:FX/Presets/Pyro:FX-Presets-Pyro
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e77:FX/Presets/PBD:FX-Presets-PBD
+4f7d3b1e-6a52-4c0e-9d7a-1c2b3a4d5e65:FX/MPM:FX-MPM
